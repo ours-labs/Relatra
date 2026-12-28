@@ -2,24 +2,24 @@
 
 [日本語](README.ja.md)
 
-Relatra is a change-impact tool for Python projects in local Git repositories. It is designed to help developers inspect relationships, preserve explicitly recorded intent, and identify files that may need review after a change.
+Relatra helps developers decide what to review after changes to a local Python project. It shows relationships identified by static analysis separately from intent explicitly recorded by the user. Relationships suggest places to review; they do not prove correctness or guarantee that all affected files are identified.
 
 ## Availability
 
-This repository currently contains introductory documentation only. It does not provide an installable package, application source, or a release. Installation commands will accompany a verified distribution; do not assume a package with a similar name is this project.
+This repository provides documentation only. It does not contain an installable package, application source code, or a release. The Windows early-access package is not available, and the EA-1.0 Terms are not in effect.
 
-## Scope
+Read the [Windows early-access information and terms](early-access/README.md) before obtaining the package when it becomes available. See [installation and usage availability](docs/GETTING_STARTED.md) for the current scope. Cloning these documents does not install Relatra.
 
-The initial target is Windows and Python projects in explicitly selected local Git repositories. Static relationships can identify review candidates; they do not establish semantic correctness or guarantee complete impact detection. Unsupported or ambiguous relationships must remain distinguishable from confirmed observations. Automatic document interpretation and background updates are not provided here.
+## Developer, provider and support
 
-See [installation and usage availability](docs/GETTING_STARTED.md).
+[Kazuki (kazuki1729)](https://github.com/kazuki1729) developed Relatra and operates and provides it as an individual under the [OURS Labs](https://github.com/ours-labs) brand. Maintainer: [kazuki1729](https://github.com/kazuki1729).
 
-## License and attribution
+Once this repository is public, use [GitHub Issues](https://github.com/ours-labs/Relatra/issues) for ordinary bugs. Those reports are public. For suspected vulnerabilities, follow the [security guidance](SECURITY.md) and do not post details in Issues.
 
-Copyright (c) 2026 Kazuki (kazuki1729). See [MIT License](LICENSE).
+## License and credit
 
-Maintained by [kazuki1729](https://github.com/kazuki1729) / [OursLab](https://github.com/ours-labs).
+Copyright (c) 2026 Kazuki (kazuki1729). See the [MIT License](LICENSE) and the [third-party notices for the early-access package](early-access/reference/THIRD_PARTY.md).
 
-Optional credit: `Relatra — kazuki1729 / OursLab — https://github.com/ours-labs/Relatra`
+Optional credit: `Relatra — developed by Kazuki (kazuki1729) — provided under the OURS Labs brand — https://github.com/ours-labs/Relatra`
 
-Credit in a product or documentation is appreciated but optional and adds no conditions to the MIT License.
+Credit is appreciated and adds no conditions to the MIT License.

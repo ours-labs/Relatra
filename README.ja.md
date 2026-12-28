@@ -2,24 +2,24 @@
 
 [English](README.md)
 
-Relatraは、ローカルGitリポジトリ内のPythonプロジェクトを対象とする変更影響ツールです。関係の確認、明示的に記録した意図の保持、変更後に確認すべきファイルの候補提示を支援することを目的としています。
+Relatra は、ローカルの Python プロジェクトを変更したあと、確認すべき箇所を見つけるためのツールです。静的解析で見つけた関係と、利用者が明示的に記録した意図を分けて表示します。関係は確認先の候補を示すもので、変更の正しさや、影響を受けるすべてのファイルの検出は保証しません。
 
-## 提供状態
+## 提供状況
 
-このリポジトリには紹介文書だけを収録しています。インストール可能なパッケージ、アプリケーションのソースコード、Releaseは提供していません。導入コマンドは検証済み配布物とともに案内します。同名・類似名のパッケージを本製品とみなさないでください。
+このリポジトリでは文書のみを公開しています。導入可能なパッケージ、アプリケーションのソースコード、Release は提供していません。Windows 先行版は未提供で、EA-1.0 利用条件はまだ発効していません。
 
-## 対象範囲
+提供が始まったら、入手前に [Windows 先行版の案内と利用条件](early-access/README.ja.md)をお読みください。現在の対象は[導入・利用の提供状況](docs/GETTING_STARTED.ja.md)で確認できます。この文書を clone しても Relatra は導入されません。
 
-初期対象はWindowsと、利用者が明示的に選択したローカルGitリポジトリ内のPythonプロジェクトです。静的な関係から確認候補を提示しても、意味的な正しさや影響の完全検出を保証しません。未対応・曖昧な関係と確認済みの観測は区別する必要があります。文書の自動解釈やバックグラウンド更新はここでは提供していません。
+## 開発者・提供者・サポート
 
-[導入・利用の提供状況](docs/GETTING_STARTED.ja.md)を参照してください。
+[Kazuki (kazuki1729)](https://github.com/kazuki1729) が Relatra を開発し、個人として [OURS Labs](https://github.com/ours-labs) ブランドで運営・提供します。保守は [kazuki1729](https://github.com/kazuki1729) が担当します。
+
+一般公開後、通常の不具合は [GitHub Issues](https://github.com/ours-labs/Relatra/issues) で報告してください。これらの投稿は公開されます。脆弱性が疑われる場合は[セキュリティの案内](SECURITY.ja.md)を確認し、詳細を Issues に投稿しないでください。
 
 ## ライセンスとクレジット
 
-Copyright (c) 2026 Kazuki (kazuki1729)。[MITライセンス](LICENSE)を参照してください。
+Copyright (c) 2026 Kazuki (kazuki1729)。[MIT ライセンス](LICENSE)と[先行版の第三者通知](early-access/reference/THIRD_PARTY.md)を参照してください。
 
-保守: [kazuki1729](https://github.com/kazuki1729) / [OursLab](https://github.com/ours-labs)。
+任意クレジット例: `Relatra — 開発: Kazuki (kazuki1729) — 提供ブランド: OURS Labs — https://github.com/ours-labs/Relatra`
 
-任意クレジット例: `Relatra — kazuki1729 / OursLab — https://github.com/ours-labs/Relatra`
-
-製品やドキュメントへの掲載を歓迎します。掲載は任意であり、MITライセンスへ追加条件を設けるものではありません。
+クレジットの掲載を歓迎します。掲載は任意で、MIT ライセンスに条件を追加しません。
