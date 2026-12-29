@@ -6,15 +6,15 @@ Relatra は、ローカルの Python プロジェクトを変更したあと、�
 
 ## 提供状況
 
-このリポジトリでは文書のみを公開しています。導入可能なパッケージ、アプリケーションのソースコード、Release は提供していません。Windows 先行版は未提供で、EA-1.0 利用条件はまだ発効していません。
+Relatra 1.2.1rc1 は Windows 11 x64 向けの先行版です。個人・商用ともに無償です。入手前に [Windows 先行版の案内と利用条件](early-access/README.ja.md)をお読みください。案内では GitHub Releases での提供状況と配布物の照合方法を説明しています。導入と最初の使い方は[導入ガイド](docs/GETTING_STARTED.ja.md)をご覧ください。
 
-提供が始まったら、入手前に [Windows 先行版の案内と利用条件](early-access/README.ja.md)をお読みください。現在の対象は[導入・利用の提供状況](docs/GETTING_STARTED.ja.md)で確認できます。この文書を clone しても Relatra は導入されません。
+リポジトリのファイルは案内文書です。clone しても Relatra は導入されず、アプリケーションのソースコードは入手できません。
 
 ## 開発者・提供者・サポート
 
 [Kazuki (kazuki1729)](https://github.com/kazuki1729) が Relatra を開発し、個人として [OURS Labs](https://github.com/ours-labs) ブランドで運営・提供します。保守は [kazuki1729](https://github.com/kazuki1729) が担当します。
 
-一般公開後、通常の不具合は [GitHub Issues](https://github.com/ours-labs/Relatra/issues) で報告してください。これらの投稿は公開されます。脆弱性が疑われる場合は[セキュリティの案内](SECURITY.ja.md)を確認し、詳細を Issues に投稿しないでください。
+通常の不具合は [GitHub Issues](https://github.com/ours-labs/Relatra/issues) で報告してください。これらの投稿は公開されます。脆弱性が疑われる場合は[セキュリティの案内](SECURITY.ja.md)を確認し、詳細を Issues に投稿しないでください。
 
 ## ライセンスとクレジット
 

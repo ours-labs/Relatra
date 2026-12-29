@@ -6,15 +6,15 @@ Relatra helps developers decide what to review after changes to a local Python p
 
 ## Availability
 
-This repository provides documentation only. It does not contain an installable package, application source code, or a release. The Windows early-access package is not available, and the EA-1.0 Terms are not in effect.
+Relatra 1.2.1rc1 is an early-access build for Windows 11 x64, for personal or commercial use at no charge. Read the [Windows early-access guide and terms](early-access/README.md) before obtaining the package. The guide explains how to check availability on GitHub Releases and verify the download. See [Getting started](docs/GETTING_STARTED.md) for installation and first use.
 
-Read the [Windows early-access information and terms](early-access/README.md) before obtaining the package when it becomes available. See [installation and usage availability](docs/GETTING_STARTED.md) for the current scope. Cloning these documents does not install Relatra.
+The repository files are documentation; cloning them does not install Relatra or provide the application source code.
 
 ## Developer, provider and support
 
 [Kazuki (kazuki1729)](https://github.com/kazuki1729) developed Relatra and operates and provides it as an individual under the [OURS Labs](https://github.com/ours-labs) brand. Maintainer: [kazuki1729](https://github.com/kazuki1729).
 
-Once this repository is public, use [GitHub Issues](https://github.com/ours-labs/Relatra/issues) for ordinary bugs. Those reports are public. For suspected vulnerabilities, follow the [security guidance](SECURITY.md) and do not post details in Issues.
+Use [GitHub Issues](https://github.com/ours-labs/Relatra/issues) for ordinary bugs. Those reports are public. For suspected vulnerabilities, follow the [security guidance](SECURITY.md) and do not post details in Issues.
 
 ## License and credit
 

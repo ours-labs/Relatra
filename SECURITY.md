@@ -8,8 +8,8 @@ Use GitHub's [private vulnerability report form](https://github.com/ours-labs/Re
 
 Do not include credentials, private project contents, or unrelated personal data in a report. Use a small synthetic example when it is enough to describe the issue.
 
-Once this repository is public, report ordinary bugs through [GitHub Issues](https://github.com/ours-labs/Relatra/issues). Those reports are public.
+Report ordinary bugs through [GitHub Issues](https://github.com/ours-labs/Relatra/issues). Those reports are public.
 
 ## Package status
 
-No installable package or release is available. The [Windows early-access information](early-access/README.md) describes the checks that will apply if the package is offered.
+Use the [Windows early-access guide](early-access/README.md) to check package availability and verify the ZIP and unsigned Setup before running it. If Windows warns or blocks execution, stop. Do not bypass protections.

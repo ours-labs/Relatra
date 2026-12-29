@@ -8,7 +8,7 @@ The MIT License in `LICENSE` covers Relatra software to which that license appli
 
 | Component / 部品 | Notice location / 通知の場所 |
 | --- | --- |
-| CPython, OpenSSL and libffi | [Python license and notices](licenses/Python-LICENSE.txt) |
+| CPython and libffi | [Python license and notices](licenses/Python-LICENSE.txt) |
 | Microsoft Visual C++ x64 runtime: `vcruntime140.dll`, `vcruntime140_1.dll` (14.52.37029.0) | [Microsoft Visual Studio Community 2026 License Terms](https://visualstudio.microsoft.com/license-terms/vs2026-ga-community/) and [Visual Studio 2026 Distributable Code](https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution#visual-c-runtime-files) |
 | attrs | [License](licenses/attrs-LICENSE) |
 | jsonschema | [License](licenses/jsonschema-COPYING) |

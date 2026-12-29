@@ -1,9 +1,9 @@
-# Installation and usage availability
+# Getting started with Windows early access
 
 [日本語](GETTING_STARTED.ja.md) · [Overview](../README.md)
 
-There is no installable Relatra distribution in this repository yet. Cloning these introductory documents does not install the application.
+This guide is for Relatra 1.2.1rc1 on Windows 11 x64. Read the [Windows early-access guide and terms](../early-access/README.md), check that the Release and ZIP are available, and verify the ZIP and Setup before installing. Cloning this repository does not install the application.
 
-A future distribution guide should specify supported Windows and Python versions, Git requirements, artifact verification, installation, explicit target selection, initial mapping, change review, and removal. One installation should serve multiple selected repositories; changing the target should not require reinstalling the application.
+See the [package guide](../early-access/reference/README.md) for installation, a first example with disposable Python files, manual updates, and removal. Setup requires explicit agreement for each new installation or app update. You can uninstall without agreeing.
 
-Access to a folder is not permission to overwrite its contents. Generated observations and explicitly recorded intent must remain separate. Before relying on impact candidates, review their evidence, coverage limits, and unresolved relationships.
+Review the selected target when Relatra asks for confirmation. Before relying on impact candidates, review their evidence, coverage limits, and unresolved relationships.
